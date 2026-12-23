@@ -1,12 +1,34 @@
-## 🖥️ PC Assembly Activity
 
-This activity involved disassembling and reassembling a 
-desktop computer. My group and I learned how to identify, 
-remove and reconnect different hardware components before 
-testing the computer.
+## 🖥️ PC Assembly & Disassembly
 
-### Reflection
+> SECP1513 | Technology and Information Systems  
+> Chapter 2: Hardware
 
-Through this activity, I gained practical knowledge of 
-computer hardware and improved my technical skills, 
-problem-solving skills and teamwork.
+### 📌 Activity Overview
+
+My group and I disassembled and reassembled a desktop
+computer to understand its internal hardware components.
+
+### ⚙️ Assembly Process
+
+| Phase | Component | Activity |
+|-------|-----------|----------|
+| 01 | PC Case | Opened the computer case |
+| 02 | Power Supply | Removed the PSU |
+| 03 | RAM | Removed the memory module |
+| 04 | Hard Disk | Removed the hard disk |
+| 05 | Cooling Fan | Removed the CPU cooling fan |
+| 06 | Reassembly | Reinstalled all components |
+| 07 | Testing | Successfully powered on the PC |
+
+### 📸 Activity Poster
+
+<p align="center">
+  <img src="PC-Assembly.png" width="500">
+</p>
+
+### 💡 Reflection
+
+This activity gave me hands-on experience in handling 
+computer hardware. I also learned the importance of 
+careful assembly, problem-solving and teamwork.

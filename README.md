@@ -23,9 +23,7 @@ computer to understand its internal hardware components.
 
 ### 📸 Activity Poster
 
-<p align="center">
-  <img src="PC-Assembly.png" width="500">
-</p>
+[📥 View PC Assembly Poster (PDF)](CHAPTER%202%20HARDWARE%20%28PC%20ASSEMBLE%29.pdf)
 
 ### 💡 Reflection
 
